@@ -1,0 +1,19 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": "./src",
+    "jsx": "react-native",
+    "types": [
+      "react",
+      "react-native",
+      "react-native-webview"
+    ]
+  },
+  "include": [
+    "App.tsx",
+    "src"
+  ]
+}
+
+
